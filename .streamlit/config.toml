@@ -1,0 +1,10 @@
+[theme]
+base = "dark"
+primaryColor = "#3B82F6"     # Tailwind blue-500
+backgroundColor = "#0B1220"  # Deep navy
+secondaryBackgroundColor = "#111827"
+textColor = "#E5E7EB"        # gray-200
+font = "sans serif"
+
+[server]
+maxUploadSize = 2048

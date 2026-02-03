@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# App outputs / generated artifacts
+app/output/
+app/output/**
+
+# Model training outputs / large binaries
+**/weights/
+**/*.pt
+**/*.onnx
+**/*.engine
+
+# Logs / media artifacts
+**/media/
+**/plates/
+
+# Jupyter
+.ipynb_checkpoints/
